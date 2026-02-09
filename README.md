@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nike ACG Search Overlay Component
 
-## Getting Started
+A responsive **React Search Overlay** component built for **Nike ACG** projects using **Tailwind CSS** and **Lucide icons**.  
+This component provides an animated, fully responsive search experience that adapts to both mobile and desktop screens.
 
-First, run the development server:
+----------
+
+## Screenshots
+
+**Large Screen**
+
+<img width="1440" height="453" alt="Screenshot 2026-02-09 at 17 26 07" src="https://github.com/user-attachments/assets/eb6cce44-11e8-43db-bc76-b18198ae65f7" />
+
+
+**Small Screen**
+
+<img width="400" height="753" alt="Screenshot 2026-02-09 at 17 26 07" src="https://github.com/user-attachments/assets/e331a77d-1ad7-44c5-95df-3ff93d41de88" />
+
+
+
+----------
+
+## Features
+
+-   **Responsive Layout**
+    
+    -   Large screens (`lg:` breakpoint) show an expanded search bar with icon and text.
+        
+    -   Small screens show a compact search button.
+        
+-   **Animated Search**
+    
+    -   Clicking the button triggers a search overlay (`SearchOverlay` component).
+        
+    -   Overlay adapts to screen size automatically.
+        
+    -   Smooth animations for opening and closing.
+        
+-   **Tailwind Styling**
+    
+    -   Fully styled with Tailwind CSS for easy theming.
+        
+    -   Hover and focus effects included for desktop interactions.
+        
+-   **Icons**
+    
+    -   Uses [Lucide React](https://lucide.dev/) for the search icon.
+        
+-   **Mobile & Desktop Friendly**
+    
+    -   Compact clickable button on mobile.
+        
+    -   Wider, interactive search input on desktop.
+
+----------
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js ≥ 15.x  
+- npm or Yarn or pnpm  
+- Basic familiarity with React 
+
+### Installation
+
+```bash
+git clone https://github.com/YaseenKannemeyer/Nike-ACG-Search0verly-React-Component.git
+cd Nike-ACG-Search0verly-React-Component
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+Open http://localhost:3000.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Production Build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build
+npm run start
+```
+---
